@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer desktop IDE window frame -->
+    <path
+        android:fillColor="#16213E"
+        android:pathData="M24,28C24,24.69 26.69,22 30,22L78,22C81.31,22 84,24.69 84,28L84,78C84,81.31 81.31,84 78,84L30,84C26.69,84 24,81.31 24,78Z"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="2.4" />
+    <!-- Top IDE window bar & traffic dots -->
+    <path
+        android:fillColor="#1F3A5F"
+        android:pathData="M26,28C26,25.8 27.8,24 30,24L78,24C80.2,24 82,25.8 82,28L82,34L26,34Z" />
+    <path
+        android:fillColor="#34D399"
+        android:pathData="M32,29m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M39,29m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M46,29m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+    <!-- Left code bracket '<' -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M44,46L34,57L44,68"
+        android:strokeColor="#34D399"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="4.2" />
+    <!-- Right code bracket '>' -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M64,46L74,57L64,68"
+        android:strokeColor="#38BDF8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="4.2" />
+    <!-- Center Compose / Kotlin diamond spark & slash -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M57,43L51,71"
+        android:strokeColor="#FBBF24"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.6" />
+    <path
+        android:fillColor="#34D399"
+        android:pathData="M54,51L58,57L54,63L50,57Z" />
+</vector>
