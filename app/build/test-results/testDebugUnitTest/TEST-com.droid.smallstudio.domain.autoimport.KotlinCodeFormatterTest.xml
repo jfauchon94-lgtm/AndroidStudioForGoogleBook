@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.droid.smallstudio.domain.autoimport.KotlinCodeFormatterTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-26T13:04:39.012Z" hostname="debian" time="0.028">
+  <properties/>
+  <testcase name="checkFormatting_detectsIndentationSpacingAndTrailingWhitespace_ignoresStrings" classname="com.droid.smallstudio.domain.autoimport.KotlinCodeFormatterTest" time="0.023"/>
+  <testcase name="formatKotlinCode_fixesAllIssuesAndIsIdempotent" classname="com.droid.smallstudio.domain.autoimport.KotlinCodeFormatterTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

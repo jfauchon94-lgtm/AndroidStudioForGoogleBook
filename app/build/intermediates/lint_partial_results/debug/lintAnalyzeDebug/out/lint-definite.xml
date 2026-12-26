@@ -1,0 +1,865 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 9.5.1" type="incidents">
+
+    <incident
+        id="OldTargetApi"
+        severity="warning"
+        message="Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the `android.os.Build.VERSION_CODES` javadoc for details.">
+        <fix-replace
+            description="Update targetSdkVersion to 37"
+            oldString="36"
+            replacement="37"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="16"
+            column="9"
+            startOffset="360"
+            endLine="16"
+            endColumn="23"
+            endOffset="374"/>
+    </incident>
+
+    <incident
+        id="AppLinkWarning"
+        severity="warning"
+        message="This intent filter has the format of an Android App Link but is missing the `autoVerify` attribute; add `android:autoVerify=&quot;true&quot;` to ensure your domain will be validated and enable App Link-related Lint warnings. If you do not want clicked URLs to bring the user to your app, remove the `android.intent.category.BROWSABLE` category, or set `android:autoVerify=&quot;false&quot;` to make it clear this is not intended to be an Android App Link.">
+        <fix-attribute
+            description="Set autoVerify=&quot;true&quot;"
+            robot="true"
+            independent="true"
+            namespace="http://schemas.android.com/apk/res/android"
+            attribute="autoVerify"
+            value="true"/>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*manifest*0}"
+            line="53"
+            column="14"
+            startOffset="2219"
+            endLine="53"
+            endColumn="27"
+            endOffset="2232"/>
+    </incident>
+
+    <incident
+        id="AndroidGradlePluginVersion"
+        severity="warning"
+        message="A newer version of Gradle than 9.6.0 is available: 9.9.4">
+        <fix-replace
+            description="Update to 9.9.4"
+            oldString="9.6.0"
+            replacement="9.9.4"
+            priority="0"/>
+        <location
+            file="../gradle/wrapper/gradle-wrapper.properties"
+            line="3"
+            column="17"
+            startOffset="81"
+            endLine="3"
+            endColumn="80"
+            endOffset="144"/>
+    </incident>
+
+    <incident
+        id="AndroidGradlePluginVersion"
+        severity="warning"
+        message="A newer version of com.android.application than 9.5.1 is available: 9.5.3">
+        <fix-replace
+            description="Replace with 9.5.3"
+            family="Update versions"
+            robot="true"
+            independent="true"
+            oldString="9.5.1"
+            replacement="9.5.3"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="2"
+            column="23"
+            startOffset="33"
+            endLine="2"
+            endColumn="30"
+            endOffset="40"/>
+        <map>
+            <entry
+                name="coordinate"
+                string="com.android.application"/>
+            <entry
+                name="revision"
+                string="9.5.3"/>
+        </map>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of `compileSdk` than 36 is available: 37">
+        <fix-replace
+            description="Set compileSdk to 37"
+            oldString="36"
+            replacement="37"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="11"
+            column="5"
+            startOffset="247"
+            endLine="11"
+            endColumn="20"
+            endOffset="262"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.core:core-ktx than 1.18.0 is available: 1.20.0">
+        <fix-replace
+            description="Change to 1.20.0"
+            family="Update versions"
+            oldString="1.18.0"
+            replacement="1.20.0"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="3"
+            column="16"
+            startOffset="56"
+            endLine="3"
+            endColumn="24"
+            endOffset="64"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.lifecycle:lifecycle-runtime-compose than 2.10.0 is available: 2.11.1">
+        <fix-replace
+            description="Change to 2.11.1"
+            family="Update versions"
+            oldString="2.10.0"
+            replacement="2.11.1"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="4"
+            column="21"
+            startOffset="85"
+            endLine="4"
+            endColumn="29"
+            endOffset="93"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.lifecycle:lifecycle-runtime-ktx than 2.10.0 is available: 2.11.1">
+        <fix-replace
+            description="Change to 2.11.1"
+            family="Update versions"
+            oldString="2.10.0"
+            replacement="2.11.1"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="4"
+            column="21"
+            startOffset="85"
+            endLine="4"
+            endColumn="29"
+            endOffset="93"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.lifecycle:lifecycle-viewmodel-compose than 2.10.0 is available: 2.11.1">
+        <fix-replace
+            description="Change to 2.11.1"
+            family="Update versions"
+            oldString="2.10.0"
+            replacement="2.11.1"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="4"
+            column="21"
+            startOffset="85"
+            endLine="4"
+            endColumn="29"
+            endOffset="93"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.activity:activity-compose than 1.13.0 is available: 1.13.1">
+        <fix-replace
+            description="Change to 1.13.1"
+            family="Update versions"
+            oldString="1.13.0"
+            replacement="1.13.1"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="5"
+            column="20"
+            startOffset="113"
+            endLine="5"
+            endColumn="28"
+            endOffset="121"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.compose:compose-bom than 2026.03.01 is available: 2026.12.00">
+        <fix-replace
+            description="Change to 2026.12.00"
+            family="Update versions"
+            oldString="2026.03.01"
+            replacement="2026.12.00"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="6"
+            column="22"
+            startOffset="143"
+            endLine="6"
+            endColumn="34"
+            endOffset="155"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.window:window than 1.5.0 is available: 1.5.1">
+        <fix-replace
+            description="Change to 1.5.1"
+            family="Update versions"
+            oldString="1.5.0"
+            replacement="1.5.1"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="7"
+            column="18"
+            startOffset="173"
+            endLine="7"
+            endColumn="25"
+            endOffset="180"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.documentfile:documentfile than 1.0.0 is available: 1.1.0">
+        <fix-replace
+            description="Change to 1.1.0"
+            family="Update versions"
+            oldString="1.0.0"
+            replacement="1.1.0"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="8"
+            column="24"
+            startOffset="204"
+            endLine="8"
+            endColumn="31"
+            endOffset="211"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.browser:browser than 1.8.0 is available: 1.10.0">
+        <fix-replace
+            description="Change to 1.10.0"
+            family="Update versions"
+            oldString="1.8.0"
+            replacement="1.10.0"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="9"
+            column="19"
+            startOffset="230"
+            endLine="9"
+            endColumn="26"
+            endOffset="237"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.graphics:graphics-path than 1.0.1 is available: 1.1.0">
+        <fix-replace
+            description="Change to 1.1.0"
+            family="Update versions"
+            oldString="1.0.1"
+            replacement="1.1.0"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="10"
+            column="24"
+            startOffset="261"
+            endLine="10"
+            endColumn="31"
+            endOffset="268"/>
+    </incident>
+
+    <incident
+        id="GradlePath"
+        severity="warning"
+        message="Avoid using absolute paths in .gradle files">
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="83"
+            column="25"
+            startOffset="1838"
+            endLine="83"
+            endColumn="91"
+            endOffset="1904"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of org.jetbrains.kotlinx:kotlinx-coroutines-android than 1.9.0 is available: 1.11.0">
+        <fix-replace
+            description="Change to 1.11.0"
+            family="Update versions"
+            oldString="1.9.0"
+            replacement="1.11.0"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="16"
+            column="14"
+            startOffset="423"
+            endLine="16"
+            endColumn="21"
+            endOffset="430"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of org.jetbrains.kotlinx:kotlinx-coroutines-test than 1.9.0 is available: 1.11.0">
+        <fix-replace
+            description="Change to 1.11.0"
+            family="Update versions"
+            oldString="1.9.0"
+            replacement="1.11.0"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="16"
+            column="14"
+            startOffset="423"
+            endLine="16"
+            endColumn="21"
+            endOffset="430"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of org.jetbrains.kotlinx:kotlinx-serialization-json than 1.7.3 is available: 1.13.0">
+        <fix-replace
+            description="Change to 1.13.0"
+            family="Update versions"
+            oldString="1.7.3"
+            replacement="1.13.0"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="17"
+            column="17"
+            startOffset="447"
+            endLine="17"
+            endColumn="24"
+            endOffset="454"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of org.jetbrains.kotlin.plugin.compose than 2.3.20 is available: 2.5.0">
+        <fix-replace
+            description="Change to 2.5.0"
+            family="Update versions"
+            oldString="2.3.20"
+            replacement="2.5.0"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="19"
+            column="10"
+            startOffset="481"
+            endLine="19"
+            endColumn="18"
+            endOffset="489"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of org.jetbrains.kotlin.plugin.serialization than 2.3.20 is available: 2.5.0">
+        <fix-replace
+            description="Change to 2.5.0"
+            family="Update versions"
+            oldString="2.3.20"
+            replacement="2.5.0"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="19"
+            column="10"
+            startOffset="481"
+            endLine="19"
+            endColumn="18"
+            endOffset="489"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of org.robolectric:robolectric than 4.18 is available: 4.18.1">
+        <fix-replace
+            description="Change to 4.18.1"
+            family="Update versions"
+            oldString="4.18"
+            replacement="4.18.1"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="20"
+            column="15"
+            startOffset="504"
+            endLine="20"
+            endColumn="21"
+            endOffset="510"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of org.conscrypt:conscrypt-openjdk-uber than 2.9.0 is available: 2.10.0">
+        <fix-replace
+            description="Change to 2.10.0"
+            family="Update versions"
+            oldString="2.9.0"
+            replacement="2.10.0"
+            priority="0"/>
+        <location
+            file="../gradle/libs.versions.toml"
+            line="21"
+            column="13"
+            startOffset="523"
+            endLine="21"
+            endColumn="20"
+            endOffset="530"/>
+    </incident>
+
+    <incident
+        id="ModifierParameter"
+        severity="warning"
+        message="Modifier parameter should be the first optional parameter">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*2}/com/droid/smallstudio/ui/components/CodeEditorPane.kt"
+            line="246"
+            column="5"
+            startOffset="10264"
+            endLine="246"
+            endColumn="13"
+            endOffset="10272"/>
+    </incident>
+
+    <incident
+        id="ModifierParameter"
+        severity="warning"
+        message="Modifier parameter should be the first optional parameter">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*2}/com/droid/smallstudio/ui/components/InspectorAndDaemonPane.kt"
+            line="173"
+            column="5"
+            startOffset="8105"
+            endLine="173"
+            endColumn="13"
+            endOffset="8113"/>
+    </incident>
+
+    <incident
+        id="ModifierParameter"
+        severity="warning"
+        message="Modifier parameter should be the first optional parameter">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*2}/com/droid/smallstudio/ui/components/ProjectExplorerPane.kt"
+            line="125"
+            column="5"
+            startOffset="5853"
+            endLine="125"
+            endColumn="13"
+            endOffset="5861"/>
+    </incident>
+
+    <incident
+        id="ObsoleteSdkInt"
+        severity="warning"
+        message="This folder configuration (`v26`) is unnecessary; `minSdkVersion` is 26. Merge all the resources in this folder into `mipmap-anydpi`.">
+        <fix-data file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/mipmap-anydpi-v26" folderName="mipmap-anydpi" requiresApi="26"/>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/mipmap-anydpi-v26"/>
+    </incident>
+
+    <incident
+        id="FrequentlyChangingValue"
+        severity="warning"
+        message="Reading a value annotated with @FrequentlyChangingValue inside composition">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*2}/com/droid/smallstudio/ui/components/StudioScrollbarsAndTooltips.kt"
+            line="243"
+            column="32"
+            startOffset="9244"
+            endLine="243"
+            endColumn="42"
+            endOffset="9254"/>
+    </incident>
+
+    <incident
+        id="FrequentlyChangingValue"
+        severity="warning"
+        message="Reading a value annotated with @FrequentlyChangingValue inside composition">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*2}/com/droid/smallstudio/ui/components/StudioScrollbarsAndTooltips.kt"
+            line="244"
+            column="34"
+            startOffset="9304"
+            endLine="244"
+            endColumn="44"
+            endOffset="9314"/>
+    </incident>
+
+    <incident
+        id="AutoboxingStateCreation"
+        severity="informational"
+        message="Prefer `mutableIntStateOf` instead of `mutableStateOf`">
+        <fix-replace
+            description="Replace with mutableIntStateOf"
+            replacement="androidx.compose.runtime.mutableIntStateOf"
+            shortenNames="true"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*2}/com/droid/smallstudio/ui/components/InspectorAndDaemonPane.kt"
+                startOffset="16244"
+                endOffset="16258"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*2}/com/droid/smallstudio/ui/components/InspectorAndDaemonPane.kt"
+            line="329"
+            column="48"
+            startOffset="16244"
+            endLine="329"
+            endColumn="62"
+            endOffset="16258"/>
+    </incident>
+
+    <incident
+        id="AutoboxingStateCreation"
+        severity="informational"
+        message="Prefer `mutableIntStateOf` instead of `mutableStateOf`">
+        <fix-replace
+            description="Replace with mutableIntStateOf"
+            replacement="androidx.compose.runtime.mutableIntStateOf"
+            shortenNames="true"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*2}/com/droid/smallstudio/ui/StudioDesktopApp.kt"
+                startOffset="8307"
+                endOffset="8321"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*2}/com/droid/smallstudio/ui/StudioDesktopApp.kt"
+            line="169"
+            column="44"
+            startOffset="8307"
+            endLine="169"
+            endColumn="58"
+            endOffset="8321"/>
+    </incident>
+
+    <incident
+        id="IconLauncherShape"
+        severity="warning"
+        message="Launcher icons should not fill every pixel of their square region; see the design guide for details">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/mipmap-hdpi/ic_launcher.png"/>
+    </incident>
+
+    <incident
+        id="IconLauncherShape"
+        severity="warning"
+        message="Launcher icons should not fill every pixel of their square region; see the design guide for details">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/mipmap-mdpi/ic_launcher.png"/>
+    </incident>
+
+    <incident
+        id="IconLauncherShape"
+        severity="warning"
+        message="Launcher icons should not fill every pixel of their square region; see the design guide for details">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/mipmap-xhdpi/ic_launcher.png"/>
+    </incident>
+
+    <incident
+        id="IconLauncherShape"
+        severity="warning"
+        message="Launcher icons should not fill every pixel of their square region; see the design guide for details">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/mipmap-xxhdpi/ic_launcher.png"/>
+    </incident>
+
+    <incident
+        id="IconLauncherShape"
+        severity="warning"
+        message="Launcher icons should not fill every pixel of their square region; see the design guide for details">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/mipmap-xxxhdpi/ic_launcher.png"/>
+    </incident>
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX extension function `String.toUri` instead?">
+        <fix-replace
+            description="Replace with the toUri extension function"
+            family="Replace with the toUri extension function"
+            robot="true"
+            independent="true"
+            oldString="Uri.parse(treeUriStr)"
+            replacement="treeUriStr.toUri()"
+            reformat="value"
+            imports="androidx.core.net.toUri"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/droid/smallstudio/data/DaemonBridgeClient.kt"
+                startOffset="33446"
+                endOffset="33467"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/droid/smallstudio/data/DaemonBridgeClient.kt"
+            line="862"
+            column="23"
+            startOffset="33446"
+            endLine="862"
+            endColumn="44"
+            endOffset="33467"/>
+    </incident>
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX extension function `String.toUri` instead?">
+        <fix-replace
+            description="Replace with the toUri extension function"
+            family="Replace with the toUri extension function"
+            robot="true"
+            independent="true"
+            oldString="Uri.parse(treeUriStr)"
+            replacement="treeUriStr.toUri()"
+            reformat="value"
+            imports="androidx.core.net.toUri"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/droid/smallstudio/data/DaemonBridgeClient.kt"
+                startOffset="35848"
+                endOffset="35869"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/droid/smallstudio/data/DaemonBridgeClient.kt"
+            line="910"
+            column="57"
+            startOffset="35848"
+            endLine="910"
+            endColumn="78"
+            endOffset="35869"/>
+    </incident>
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX extension function `String.toUri` instead?">
+        <fix-replace
+            description="Replace with the toUri extension function"
+            family="Replace with the toUri extension function"
+            robot="true"
+            independent="true"
+            oldString="Uri.parse(url)"
+            replacement="url.toUri()"
+            reformat="value"
+            imports="androidx.core.net.toUri"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*2}/com/droid/smallstudio/ui/components/InspectorAndDaemonPane.kt"
+                startOffset="63676"
+                endOffset="63690"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*2}/com/droid/smallstudio/ui/components/InspectorAndDaemonPane.kt"
+            line="1433"
+            column="83"
+            startOffset="63676"
+            endLine="1433"
+            endColumn="97"
+            endOffset="63690"/>
+    </incident>
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX extension function `String.toUri` instead?">
+        <fix-replace
+            description="Replace with the toUri extension function"
+            family="Replace with the toUri extension function"
+            robot="true"
+            independent="true"
+            oldString="Uri.parse(&quot;https://smallstudio.droid.app/workspace/$projName&quot;)"
+            replacement="&quot;https://smallstudio.droid.app/workspace/$projName&quot;.toUri()"
+            reformat="value"
+            imports="androidx.core.net.toUri"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*2}/com/droid/smallstudio/MainActivity.kt"
+                startOffset="11192"
+                endOffset="11254"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*2}/com/droid/smallstudio/MainActivity.kt"
+            line="254"
+            column="29"
+            startOffset="11192"
+            endLine="254"
+            endColumn="91"
+            endOffset="11254"/>
+    </incident>
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX extension function `String.toUri` instead?">
+        <fix-replace
+            description="Replace with the toUri extension function"
+            family="Replace with the toUri extension function"
+            robot="true"
+            independent="true"
+            oldString="Uri.parse(&quot;https://smallstudio.droid.app/workspace/$projName&quot;)"
+            replacement="&quot;https://smallstudio.droid.app/workspace/$projName&quot;.toUri()"
+            reformat="value"
+            imports="androidx.core.net.toUri"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*2}/com/droid/smallstudio/MainActivity.kt"
+                startOffset="11192"
+                endOffset="11254"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*2}/com/droid/smallstudio/MainActivity.kt"
+            line="254"
+            column="29"
+            startOffset="11192"
+            endLine="254"
+            endColumn="91"
+            endOffset="11254"/>
+    </incident>
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX extension function `String.toUri` instead?">
+        <fix-replace
+            description="Replace with the toUri extension function"
+            family="Replace with the toUri extension function"
+            robot="true"
+            independent="true"
+            oldString="Uri.parse(linkUrl)"
+            replacement="linkUrl.toUri()"
+            reformat="value"
+            imports="androidx.core.net.toUri"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*2}/com/droid/smallstudio/ui/StudioDesktopApp.kt"
+                startOffset="84687"
+                endOffset="84705"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*2}/com/droid/smallstudio/ui/StudioDesktopApp.kt"
+            line="1328"
+            column="80"
+            startOffset="84687"
+            endLine="1328"
+            endColumn="98"
+            endOffset="84705"/>
+    </incident>
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX extension function `String.toUri` instead?">
+        <fix-replace
+            description="Replace with the toUri extension function"
+            family="Replace with the toUri extension function"
+            robot="true"
+            independent="true"
+            oldString="Uri.parse(treeUriStr)"
+            replacement="treeUriStr.toUri()"
+            reformat="value"
+            imports="androidx.core.net.toUri"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/droid/smallstudio/data/StudioWorkspaceRepository.kt"
+                startOffset="15317"
+                endOffset="15338"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/droid/smallstudio/data/StudioWorkspaceRepository.kt"
+            line="377"
+            column="61"
+            startOffset="15317"
+            endLine="377"
+            endColumn="82"
+            endOffset="15338"/>
+    </incident>
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX extension function `String.toUri` instead?">
+        <fix-replace
+            description="Replace with the toUri extension function"
+            family="Replace with the toUri extension function"
+            robot="true"
+            independent="true"
+            oldString="Uri.parse(safUriStr)"
+            replacement="safUriStr.toUri()"
+            reformat="value"
+            imports="androidx.core.net.toUri"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/droid/smallstudio/data/StudioWorkspaceRepository.kt"
+                startOffset="19638"
+                endOffset="19658"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/droid/smallstudio/data/StudioWorkspaceRepository.kt"
+            line="473"
+            column="64"
+            startOffset="19638"
+            endLine="473"
+            endColumn="84"
+            endOffset="19658"/>
+    </incident>
+
+</incidents>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.droid.smallstudio.ui.StudioViewModelTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-26T13:04:55.754Z" hostname="debian" time="0.57">
+  <properties/>
+  <testcase name="multiSelectCtrlAndShift_andBuildAndDeployFlow_updatesHistoryAndJumpsToDiagnostic" classname="com.droid.smallstudio.ui.StudioViewModelTest" time="0.14"/>
+  <testcase name="downloadAndInstallLibrary_inComposeMultiplatformProject_writesToMatchingTargetAndIndexes" classname="com.droid.smallstudio.ui.StudioViewModelTest" time="0.186"/>
+  <testcase name="onEditorCodeChanged_suggestsAndAppliesAutoImportFromProjectAndCompose" classname="com.droid.smallstudio.ui.StudioViewModelTest" time="0.104"/>
+  <testcase name="assetCatalogAndCursorAltEnter_resolvesAllLibsVersionsTomlComponentsMethodsAndProperties" classname="com.droid.smallstudio.ui.StudioViewModelTest" time="0.128"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[System.logW: A resource failed to call close. 
+System.logW: A resource failed to call close. 
+System.logW: A resource failed to call close. 
+System.logW: A resource failed to call close. 
+]]></system-err>
+</testsuite>

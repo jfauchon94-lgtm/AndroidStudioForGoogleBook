@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.droid.smallstudio.domain.autoimport.AutoImportEngineTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-26T13:04:38.238Z" hostname="debian" time="0.076">
+  <properties/>
+  <testcase name="suggestCompletions_ranksProjectAndComposeSymbolsByPrefix" classname="com.droid.smallstudio.domain.autoimport.AutoImportEngineTest" time="0.045"/>
+  <testcase name="applyUnambiguousAutoImports_addsUniqueSymbolsAndFlagsAmbiguousPreviewInCmp" classname="com.droid.smallstudio.domain.autoimport.AutoImportEngineTest" time="0.014"/>
+  <testcase name="applyUnambiguousAutoImports_addsOnlyGetValueForReadOnlyValByRemember" classname="com.droid.smallstudio.domain.autoimport.AutoImportEngineTest" time="0.002"/>
+  <testcase name="optimizeImports_removesUnusedImportsAndSortsRemaining" classname="com.droid.smallstudio.domain.autoimport.AutoImportEngineTest" time="0.001"/>
+  <testcase name="applyUnambiguousAutoImports_addsGetValueAndSetValueForByRememberDelegates" classname="com.droid.smallstudio.domain.autoimport.AutoImportEngineTest" time="0.004"/>
+  <testcase name="syntaxHighlighterAndPreviewExtractor_detectTokensAndComposables" classname="com.droid.smallstudio.domain.autoimport.AutoImportEngineTest" time="0.005"/>
+  <testcase name="indexProjectFiles_extractsProjectClassesComposablesAndCmpConfig" classname="com.droid.smallstudio.domain.autoimport.AutoImportEngineTest" time="0.002"/>
+  <testcase name="insertImport_insertsAlphabeticallyUnderPackageWithoutDuplicatesOrSamePackage" classname="com.droid.smallstudio.domain.autoimport.AutoImportEngineTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

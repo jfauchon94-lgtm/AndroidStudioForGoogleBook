@@ -1,0 +1,318 @@
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/app/build.gradle.kts:16: Warning: Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the android.os.Build.VERSION_CODES javadoc for details. [OldTargetApi]
+        targetSdk = 36
+        ~~~~~~~~~~~~~~
+
+   Explanation for issues of type "OldTargetApi":
+   When your application or sdk runs on a version of Android that is more
+   recent than your targetSdk specifies that it has been tested with, various
+   compatibility modes kick in. This ensures that your application continues
+   to work, but it may look out of place. For example, if the targetSdk is
+   less than 14, your app may get an option button in the UI.
+
+   To fix this issue, set the targetSdk to the highest available value. Then
+   test your app to make sure everything works correctly. You may want to
+   consult the compatibility notes to see what changes apply to each version
+   you are adding support for:
+   https://developer.android.com/reference/android/os/Build.VERSION_CODES.html
+   as well as follow this guide:
+   https://developer.android.com/distribute/best-practices/develop/target-sdk.
+   html
+
+   https://developer.android.com/distribute/best-practices/develop/target-sdk.html
+
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/app/src/main/AndroidManifest.xml:53: Warning: This intent filter has the format of an Android App Link but is missing the autoVerify attribute; add android:autoVerify="true" to ensure your domain will be validated and enable App Link-related Lint warnings. If you do not want clicked URLs to bring the user to your app, remove the android.intent.category.BROWSABLE category, or set android:autoVerify="false" to make it clear this is not intended to be an Android App Link. [AppLinkWarning]
+            <intent-filter>
+             ~~~~~~~~~~~~~
+
+   Explanation for issues of type "AppLinkWarning":
+   From Android 12, intent filters that use the HTTP and HTTPS schemes will no
+   longer               bring the user to your app when the user clicks a
+   link, unless the intent filter is               an Android App Link. Such
+   intent filters must include certain elements, and at least              
+   one Android App Link for each domain must have android:autoVerify="true" to
+   verify               ownership of the domain. We recommend adding
+   android:autoVerify="true" to any intent               filter that is
+   intended to be an App Link, in case the other App Links are modified.
+
+   https://developer.android.com/training/app-links
+   https://g.co/AppIndexing/AndroidStudio
+
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/gradle/wrapper/gradle-wrapper.properties:3: Warning: A newer version of Gradle than 9.6.0 is available: 9.9.4 [AndroidGradlePluginVersion]
+distributionUrl=https\://services.gradle.org/distributions/gradle-9.6.0-bin.zip
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/gradle/libs.versions.toml:2: Warning: A newer version of com.android.application than 9.5.1 is available: 9.5.3 [AndroidGradlePluginVersion]
+androidGradlePlugin = "9.5.1"
+                      ~~~~~~~
+
+   Explanation for issues of type "AndroidGradlePluginVersion":
+   This detector looks for usage of the Android Gradle Plugin where the
+   version you are using is not the current stable release. Using older
+   versions is fine, and there are cases where you deliberately want to stick
+   with an older version. However, you may simply not be aware that a more
+   recent version is available, and that is what this lint check helps find.
+
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/app/build.gradle.kts:11: Warning: A newer version of compileSdk than 36 is available: 37 [GradleDependency]
+    compileSdk = 36
+    ~~~~~~~~~~~~~~~
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/gradle/libs.versions.toml:3: Warning: A newer version of androidx.core:core-ktx than 1.18.0 is available: 1.20.0 [GradleDependency]
+androidxCore = "1.18.0"
+               ~~~~~~~~
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/gradle/libs.versions.toml:4: Warning: A newer version of androidx.lifecycle:lifecycle-runtime-compose than 2.10.0 is available: 2.11.1 [GradleDependency]
+androidxLifecycle = "2.10.0"
+                    ~~~~~~~~
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/gradle/libs.versions.toml:4: Warning: A newer version of androidx.lifecycle:lifecycle-runtime-ktx than 2.10.0 is available: 2.11.1 [GradleDependency]
+androidxLifecycle = "2.10.0"
+                    ~~~~~~~~
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/gradle/libs.versions.toml:4: Warning: A newer version of androidx.lifecycle:lifecycle-viewmodel-compose than 2.10.0 is available: 2.11.1 [GradleDependency]
+androidxLifecycle = "2.10.0"
+                    ~~~~~~~~
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/gradle/libs.versions.toml:5: Warning: A newer version of androidx.activity:activity-compose than 1.13.0 is available: 1.13.1 [GradleDependency]
+androidxActivity = "1.13.0"
+                   ~~~~~~~~
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/gradle/libs.versions.toml:6: Warning: A newer version of androidx.compose:compose-bom than 2026.03.01 is available: 2026.12.00 [GradleDependency]
+androidxComposeBom = "2026.03.01"
+                     ~~~~~~~~~~~~
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/gradle/libs.versions.toml:7: Warning: A newer version of androidx.window:window than 1.5.0 is available: 1.5.1 [GradleDependency]
+androidxWindow = "1.5.0"
+                 ~~~~~~~
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/gradle/libs.versions.toml:8: Warning: A newer version of androidx.documentfile:documentfile than 1.0.0 is available: 1.1.0 [GradleDependency]
+androidxDocumentfile = "1.0.0"
+                       ~~~~~~~
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/gradle/libs.versions.toml:9: Warning: A newer version of androidx.browser:browser than 1.8.0 is available: 1.10.0 [GradleDependency]
+androidxBrowser = "1.8.0"
+                  ~~~~~~~
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/gradle/libs.versions.toml:10: Warning: A newer version of androidx.graphics:graphics-path than 1.0.1 is available: 1.1.0 [GradleDependency]
+androidxGraphicsPath = "1.0.1"
+                       ~~~~~~~
+
+   Explanation for issues of type "GradleDependency":
+   This detector looks for usages of libraries where the version you are using
+   is not the current stable release. Using older versions is fine, and there
+   are cases where you deliberately want to stick with an older version.
+   However, you may simply not be aware that a more recent version is
+   available, and that is what this lint check helps find.
+
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/app/build.gradle.kts:83: Warning: Avoid using absolute paths in .gradle files [GradlePath]
+    debugImplementation(files("/home/droid/.local/lib/antigravity/antigravity-bridge.aar"))
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "GradlePath":
+   Gradle build scripts are meant to be cross platform, so file paths use
+   Unix-style path separators (a forward slash) rather than Windows path
+   separators (a backslash). Similarly, to keep projects portable and
+   repeatable, avoid using absolute paths on the system; keep files within the
+   project instead. To share code between projects, consider creating an
+   android-library and an AAR dependency
+
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/gradle/libs.versions.toml:16: Warning: A newer version of org.jetbrains.kotlinx:kotlinx-coroutines-android than 1.9.0 is available: 1.11.0 [NewerVersionAvailable]
+coroutines = "1.9.0"
+             ~~~~~~~
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/gradle/libs.versions.toml:16: Warning: A newer version of org.jetbrains.kotlinx:kotlinx-coroutines-test than 1.9.0 is available: 1.11.0 [NewerVersionAvailable]
+coroutines = "1.9.0"
+             ~~~~~~~
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/gradle/libs.versions.toml:17: Warning: A newer version of org.jetbrains.kotlinx:kotlinx-serialization-json than 1.7.3 is available: 1.13.0 [NewerVersionAvailable]
+serialization = "1.7.3"
+                ~~~~~~~
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/gradle/libs.versions.toml:19: Warning: A newer version of org.jetbrains.kotlin.plugin.compose than 2.3.20 is available: 2.5.0 [NewerVersionAvailable]
+kotlin = "2.3.20"
+         ~~~~~~~~
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/gradle/libs.versions.toml:19: Warning: A newer version of org.jetbrains.kotlin.plugin.serialization than 2.3.20 is available: 2.5.0 [NewerVersionAvailable]
+kotlin = "2.3.20"
+         ~~~~~~~~
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/gradle/libs.versions.toml:20: Warning: A newer version of org.robolectric:robolectric than 4.18 is available: 4.18.1 [NewerVersionAvailable]
+robolectric = "4.18"
+              ~~~~~~
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/gradle/libs.versions.toml:21: Warning: A newer version of org.conscrypt:conscrypt-openjdk-uber than 2.9.0 is available: 2.10.0 [NewerVersionAvailable]
+conscrypt = "2.9.0"
+            ~~~~~~~
+
+   Explanation for issues of type "NewerVersionAvailable":
+   This detector checks with a central repository to see if there are newer
+   versions available for the dependencies used by this project. This is
+   similar to the GradleDependency check, which checks for newer versions
+   available in the Android SDK tools and libraries, but this works with any
+   MavenCentral dependency, and connects to the library every time, which
+   makes it more flexible but also much slower.
+
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/app/src/main/kotlin/com/droid/smallstudio/ui/components/CodeEditorPane.kt:246: Warning: Modifier parameter should be the first optional parameter [ModifierParameter from androidx.compose.ui]
+    modifier: Modifier = Modifier
+    ~~~~~~~~
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/app/src/main/kotlin/com/droid/smallstudio/ui/components/InspectorAndDaemonPane.kt:173: Warning: Modifier parameter should be the first optional parameter [ModifierParameter from androidx.compose.ui]
+    modifier: Modifier = Modifier
+    ~~~~~~~~
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/app/src/main/kotlin/com/droid/smallstudio/ui/components/ProjectExplorerPane.kt:125: Warning: Modifier parameter should be the first optional parameter [ModifierParameter from androidx.compose.ui]
+    modifier: Modifier = Modifier
+    ~~~~~~~~
+
+   Explanation for issues of type "ModifierParameter":
+   The first (or only) Modifier parameter in a Composable function should
+   follow the following rules:
+   - Be named modifier
+   - Have a type of Modifier
+   - Either have no default value, or have a default value of Modifier
+   - If optional, be the first optional parameter in the parameter list
+
+   Vendor: Jetpack Compose
+   Identifier: androidx.compose.ui
+   Feedback: https://issuetracker.google.com/issues/new?component=612128
+
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/app/src/main/res/mipmap-anydpi-v26: Warning: This folder configuration (v26) is unnecessary; minSdkVersion is 26. Merge all the resources in this folder into mipmap-anydpi. [ObsoleteSdkInt]
+
+   Explanation for issues of type "ObsoleteSdkInt":
+   This check flags version checks that are not necessary, because the
+   minSdkVersion (or surrounding known API level) is already at least as high
+   as the version checked for.
+
+   Similarly, it also looks for resources in -vNN folders, such as values-v14
+   where the version qualifier is less than or equal to the minSdkVersion,
+   where the contents should be merged into the best folder.
+
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/app/src/main/kotlin/com/droid/smallstudio/ui/components/StudioScrollbarsAndTooltips.kt:243: Warning: Reading a value annotated with @FrequentlyChangingValue inside composition [FrequentlyChangingValue from androidx.compose.runtime]
+    val totalItems = listState.layoutInfo.totalItemsCount
+                               ~~~~~~~~~~
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/app/src/main/kotlin/com/droid/smallstudio/ui/components/StudioScrollbarsAndTooltips.kt:244: Warning: Reading a value annotated with @FrequentlyChangingValue inside composition [FrequentlyChangingValue from androidx.compose.runtime]
+    val visibleItems = listState.layoutInfo.visibleItemsInfo.size
+                                 ~~~~~~~~~~
+
+   Explanation for issues of type "FrequentlyChangingValue":
+   Reading a value annotated with @FrequentlyChangingValue inside composition
+   can cause performance issues due to frequent recompositions. To avoid
+   frequent recompositions, instead consider:
+
+   - Using derivedStateOf to filter state changes based on a provided
+   calculation. For example, rather than recomposing on every scroll position
+   change, only recomposing if the scroll position changes from 0 (at the top
+   of the list) to greater than 0 (not at the top of the list), and vice
+   versa.
+   - Using snapshotFlow to create a flow of changes from a provided state.
+   This can then be collected inside a LaunchedEffect, and used to make
+   changes without needing to recompose.
+   - If using Compose UI, read this value inside measure / layout / draw,
+   depending on where it is needed. This will cause invalidation of the
+   corresponding phase, instead of a recomposition. See developer.android.com
+   for more information on Jetpack Compose phases.
+
+   Vendor: Jetpack Compose
+   Identifier: androidx.compose.runtime
+   Feedback: https://issuetracker.google.com/issues/new?component=612128
+
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/app/src/main/kotlin/com/droid/smallstudio/ui/components/InspectorAndDaemonPane.kt:329: Hint: Prefer mutableIntStateOf instead of mutableStateOf [AutoboxingStateCreation from androidx.compose.runtime]
+    var simulatedCounter by rememberSaveable { mutableStateOf(1) }
+                                               ~~~~~~~~~~~~~~
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/app/src/main/kotlin/com/droid/smallstudio/ui/StudioDesktopApp.kt:169: Hint: Prefer mutableIntStateOf instead of mutableStateOf [AutoboxingStateCreation from androidx.compose.runtime]
+    var activeTextFocusCount by remember { mutableStateOf(0) }
+                                           ~~~~~~~~~~~~~~
+
+   Explanation for issues of type "AutoboxingStateCreation":
+   Calling mutableStateOf<T>() when T is either backed by a primitive type on
+   the JVM or is a value class results in a state implementation that requires
+   all state values to be boxed. This usually causes an additional allocation
+   for each state write, and adds some additional work to auto-unbox values
+   when reading the value of the state. Instead, prefer to use a specialized
+   primitive state implementation for Int, Long, Float, and Double when the
+   state does not need to track null values and does not override the default
+   SnapshotMutationPolicy. See mutableIntStateOf(), mutableLongStateOf(),
+   mutableFloatStateOf(), and mutableDoubleStateOf() for more information.
+
+   Vendor: Jetpack Compose
+   Identifier: androidx.compose.runtime
+   Feedback: https://issuetracker.google.com/issues/new?component=612128
+
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/app/src/main/res/mipmap-hdpi/ic_launcher.png: Warning: Launcher icons should not fill every pixel of their square region; see the design guide for details [IconLauncherShape]
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/app/src/main/res/mipmap-mdpi/ic_launcher.png: Warning: Launcher icons should not fill every pixel of their square region; see the design guide for details [IconLauncherShape]
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/app/src/main/res/mipmap-xhdpi/ic_launcher.png: Warning: Launcher icons should not fill every pixel of their square region; see the design guide for details [IconLauncherShape]
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/app/src/main/res/mipmap-xxhdpi/ic_launcher.png: Warning: Launcher icons should not fill every pixel of their square region; see the design guide for details [IconLauncherShape]
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png: Warning: Launcher icons should not fill every pixel of their square region; see the design guide for details [IconLauncherShape]
+
+   Explanation for issues of type "IconLauncherShape":
+   According to the Android Design Guide
+   (https://d.android.com/r/studio-ui/designer/material/iconography) your
+   launcher icons should "use a distinct silhouette", a "three-dimensional,
+   front view, with a slight perspective as if viewed from above, so that
+   users perceive some depth."
+
+   The unique silhouette implies that your launcher icon should not be a
+   filled square.
+
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/app/src/main/java/com/droid/smallstudio/data/DaemonBridgeClient.kt:862: Warning: Use the KTX extension function String.toUri instead? [UseKtx]
+        val treeUri = Uri.parse(treeUriStr)
+                      ~~~~~~~~~~~~~~~~~~~~~
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/app/src/main/java/com/droid/smallstudio/data/DaemonBridgeClient.kt:910: Warning: Use the KTX extension function String.toUri instead? [UseKtx]
+        val rootDoc = DocumentFile.fromTreeUri(context, Uri.parse(treeUriStr))
+                                                        ~~~~~~~~~~~~~~~~~~~~~
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/app/src/main/kotlin/com/droid/smallstudio/ui/components/InspectorAndDaemonPane.kt:1433: Warning: Use the KTX extension function String.toUri instead? [UseKtx]
+                            CustomTabsIntent.Builder().build().launchUrl(context, Uri.parse(url))
+                                                                                  ~~~~~~~~~~~~~~
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/app/src/main/kotlin/com/droid/smallstudio/MainActivity.kt:254: Warning: Use the KTX extension function String.toUri instead? [UseKtx]
+        outContent.webUri = Uri.parse("https://smallstudio.droid.app/workspace/$projName")
+                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/app/src/main/kotlin/com/droid/smallstudio/MainActivity.kt:254: Warning: Use the KTX extension function String.toUri instead? [UseKtx]
+        outContent.webUri = Uri.parse("https://smallstudio.droid.app/workspace/$projName")
+                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/app/src/main/kotlin/com/droid/smallstudio/ui/StudioDesktopApp.kt:1328: Warning: Use the KTX extension function String.toUri instead? [UseKtx]
+                                                    Intent(Intent.ACTION_VIEW, Uri.parse(linkUrl))
+                                                                               ~~~~~~~~~~~~~~~~~~
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/app/src/main/java/com/droid/smallstudio/data/StudioWorkspaceRepository.kt:377: Warning: Use the KTX extension function String.toUri instead? [UseKtx]
+            val rootDoc = DocumentFile.fromTreeUri(context, Uri.parse(treeUriStr)) ?: return null
+                                                            ~~~~~~~~~~~~~~~~~~~~~
+/mnt/shared/Documents/EchoProtocol/SmallAndroidStudio/app/src/main/java/com/droid/smallstudio/data/StudioWorkspaceRepository.kt:473: Warning: Use the KTX extension function String.toUri instead? [UseKtx]
+            var currentDir = DocumentFile.fromTreeUri(context, Uri.parse(safUriStr)) ?: return
+                                                               ~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "UseKtx":
+   The Android KTX libraries decorates the Android platform SDK as well as
+   various libraries with more convenient extension functions available from
+   Kotlin, allowing you to use default parameters, named parameters, and
+   more.
+
+   Available options:
+
+   **remove-defaults** (default is true):
+   Whether to skip arguments that match the defaults provided by the extension.
+
+   Extensions often provide default values for some of the parameters. For example:
+   ```kotlin
+   fun Path.readLines(charset: Charset = Charsets.UTF_8): List<String> { return Files.readAllLines(this, charset) }
+   ```
+   This lint check will by default automatically omit parameters that match the default, so if your code was calling
+
+   ```kotlin
+   Files.readAllLines(file, Charset.UTF_8)
+   ```
+   lint would replace this with
+   ```kotlin
+   file.readLines()
+   ```
+   rather than
+
+   ```kotlin
+   file.readLines(Charset.UTF_8
+   ```
+   You can turn this behavior off using this option.
+
+   To configure this option, use a `lint.xml` file with an <option> like this:
+
+   ```xml
+   <lint>
+       <issue id="UseKtx">
+           <option name="remove-defaults" value="true" />
+       </issue>
+   </lint>
+   ```
+
+   **require-present** (default is true):
+   Whether to only offer extensions already available.
+
+   This option lets you only have lint suggest extension replacements if those extensions are already available on the class path (in other words, you're already depending on the library containing the extension method.)
+
+   To configure this option, use a `lint.xml` file with an <option> like this:
+
+   ```xml
+   <lint>
+       <issue id="UseKtx">
+           <option name="require-present" value="true" />
+       </issue>
+   </lint>
+   ```
+
+0 errors, 42 warnings, 2 hints
